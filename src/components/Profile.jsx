@@ -1,14 +1,15 @@
-import users from './data.js'
-function use(user) {
+
+function profile({name,role,bio,isAvailable}) {
   return (
     <>
       <div id="main" >
-        <h1>{user.name}</h1>
-        <h2>{user.role}</h2>
-        <h3>{user.bio}</h3>
-        <p>{user.isAvailable}</p>
+        <h1>{name}</h1>
+        <h2>{role}</h2>
+        <h3>{bio}</h3>
+        <p>{isAvailable}</p>
       </div>
     </>
   )
 };
-export default use;
+
+export default profile;
